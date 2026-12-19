@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 3fa927e9-f488-47f1-825a-7489fb4576d3
+
+localResources:
+  collections:
+    - ../EventHub_API_Tests.postman_collection.json
