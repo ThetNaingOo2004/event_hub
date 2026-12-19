@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{base_url}}/api/events/"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Invalid Event",
+      "category": 1,
+      "organizer": 1,
+      "price": "-10.00",
+      "max_capacity": 0,
+      "start_date": "2026-12-25T09:00:00Z"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Status code is 400 Bad Request', function () {
+          pm.response.to.have.status(400);
+      });
+    language: text/javascript
+order: 9000

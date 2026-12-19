@@ -1,0 +1,4 @@
+$kind: collection
+description: Postman test collection for EventHub Backend Service (Django 5.x + DRF).
+variables:
+  base_url: http://127.0.0.1:8000

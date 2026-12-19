@@ -5,3 +5,7 @@ workspace:
 localResources:
   collections:
     - ../EventHub_API_Tests.postman_collection.json
+
+cloudResources:
+  collections:
+    ../postman/collections/EventHub_API_Tests: b9ada31b-43fa-492e-9c79-9f745804c0d7

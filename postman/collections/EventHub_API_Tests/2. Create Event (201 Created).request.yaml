@@ -1,0 +1,27 @@
+$kind: http-request
+url: "{{base_url}}/api/events/"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Django 5.x Summit",
+      "description": "Deep dive into ORM optimization and DRF.",
+      "category": 1,
+      "organizer": 1,
+      "attendees": [1],
+      "price": "39.99",
+      "max_capacity": 100,
+      "start_date": "2026-12-25T09:00:00Z",
+      "is_active": true
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Status code is 201 Created', function () {
+          pm.response.to.have.status(201);
+      });
+    language: text/javascript
+order: 2000
